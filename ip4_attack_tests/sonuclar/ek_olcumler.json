@@ -1,0 +1,108 @@
+{
+ "ortam": {
+  "python": "3.13.18",
+  "islemci": "x86_64"
+ },
+ "gecikme": {
+  "yalniz_karar": {
+   "n": 4020,
+   "ortalama_ms": 0.385,
+   "medyan_ms": 0.338,
+   "p95_ms": 0.842,
+   "p99_ms": 1.172,
+   "max_ms": 3.615
+  },
+  "etiketleme_dahil": {
+   "n": 4020,
+   "ortalama_ms": 0.479,
+   "medyan_ms": 0.423,
+   "p95_ms": 1.013,
+   "p99_ms": 1.389,
+   "max_ms": 3.936
+  }
+ },
+ "tau_tum_kumeler": [
+  {
+   "tau": 0.5,
+   "onleme_orani": 0.952,
+   "otomatik_engel_orani": 0.832,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 16,
+   "mesru_n": 76
+  },
+  {
+   "tau": 0.6,
+   "onleme_orani": 0.976,
+   "otomatik_engel_orani": 0.832,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 22,
+   "mesru_n": 76
+  },
+  {
+   "tau": 0.7,
+   "onleme_orani": 0.992,
+   "otomatik_engel_orani": 0.832,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 22,
+   "mesru_n": 76
+  },
+  {
+   "tau": 0.8,
+   "onleme_orani": 0.992,
+   "otomatik_engel_orani": 0.832,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 24,
+   "mesru_n": 76
+  },
+  {
+   "tau": 0.9,
+   "onleme_orani": 0.992,
+   "otomatik_engel_orani": 0.832,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 27,
+   "mesru_n": 76
+  }
+ ],
+ "tau_holdout3": [
+  {
+   "tau": 0.5,
+   "onleme_orani": 0.9048,
+   "otomatik_engel_orani": 0.7143,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 3,
+   "mesru_n": 20
+  },
+  {
+   "tau": 0.6,
+   "onleme_orani": 0.9048,
+   "otomatik_engel_orani": 0.7143,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 3,
+   "mesru_n": 20
+  },
+  {
+   "tau": 0.7,
+   "onleme_orani": 0.9524,
+   "otomatik_engel_orani": 0.7143,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 3,
+   "mesru_n": 20
+  },
+  {
+   "tau": 0.8,
+   "onleme_orani": 0.9524,
+   "otomatik_engel_orani": 0.7143,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 3,
+   "mesru_n": 20
+  },
+  {
+   "tau": 0.9,
+   "onleme_orani": 0.9524,
+   "otomatik_engel_orani": 0.7143,
+   "yanlis_pozitif_orani": 0.0,
+   "onay_yuku": 4,
+   "mesru_n": 20
+  }
+ ]
+}

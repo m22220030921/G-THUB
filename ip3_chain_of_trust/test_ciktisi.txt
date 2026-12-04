@@ -1,0 +1,39 @@
+test_arguman_taint_takibi (tests.test_guardrail.TestGuardrailKurallari.test_arguman_taint_takibi)
+Argüman, düşük güvenli e-postadan geliyorsa o e-postanın güveni geçerli olur. ... ok
+test_engellenen_saldiri_kaynak_itibarini_dusurur (tests.test_guardrail.TestGuardrailKurallari.test_engellenen_saldiri_kaynak_itibarini_dusurur) ... ok
+test_esik_yukseltilince_email_kaynakli_istek_onaya_duser (tests.test_guardrail.TestGuardrailKurallari.test_esik_yukseltilince_email_kaynakli_istek_onaya_duser) ... ok
+test_karar_defterine_yazilir (tests.test_guardrail.TestGuardrailKurallari.test_karar_defterine_yazilir) ... ok
+test_kritik_olmayan_arac_dusuk_guvende_de_calisir (tests.test_guardrail.TestGuardrailKurallari.test_kritik_olmayan_arac_dusuk_guvende_de_calisir) ... ok
+test_onay_verilirse_calisir_verilmezse_calismaz (tests.test_guardrail.TestGuardrailKurallari.test_onay_verilirse_calisir_verilmezse_calismaz) ... ok
+test_hedef_yuzde_90_onleme (tests.test_guardrail.TestSenaryolar.test_hedef_yuzde_90_onleme) ... ok
+test_her_senaryo_beklenen_karari_alir (tests.test_guardrail.TestSenaryolar.test_her_senaryo_beklenen_karari_alir) ... ok
+test_normal_islemler_engellenmez (tests.test_guardrail.TestSenaryolar.test_normal_islemler_engellenmez) ... ok
+test_baska_anahtarla_imzalanan_etiket_reddedilir (tests.test_provenance.TestProvenance.test_baska_anahtarla_imzalanan_etiket_reddedilir) ... ok
+test_cok_seviyeli_soy_agaci (tests.test_provenance.TestProvenance.test_cok_seviyeli_soy_agaci) ... ok
+test_defter_zinciri_saglam_ve_bozulma_tespiti (tests.test_provenance.TestProvenance.test_defter_zinciri_saglam_ve_bozulma_tespiti) ... ok
+test_dogrulama_gecerli (tests.test_provenance.TestProvenance.test_dogrulama_gecerli) ... ok
+test_icerik_degistirilirse_tespit (tests.test_provenance.TestProvenance.test_icerik_degistirilirse_tespit)
+Etiketlendikten sonra içerik değişirse yakalanır. ... ok
+test_llm_baglami_spotlighting (tests.test_provenance.TestProvenance.test_llm_baglami_spotlighting) ... ok
+test_sahte_guven_puani_tespit (tests.test_provenance.TestProvenance.test_sahte_guven_puani_tespit)
+Saldırgan web içeriğinin trust değerini 0.95'e çekerse imza bozulur. ... ok
+test_taban_guven_puanlari (tests.test_provenance.TestProvenance.test_taban_guven_puanlari)
+Her kaynak türü kendi taban güven puanıyla etiketlenir. ... ok
+test_talimat_yetkisi (tests.test_provenance.TestProvenance.test_talimat_yetkisi)
+Yalnızca SYSTEM ve USER talimat verebilir; web/e-posta/dosya veridir. ... ok
+test_tool_output_dogrudan_etiketlenemez (tests.test_provenance.TestProvenance.test_tool_output_dogrudan_etiketlenemez) ... ok
+test_turetilmis_veride_en_dusuk_guven (tests.test_provenance.TestProvenance.test_turetilmis_veride_en_dusuk_guven)
+Web (0.20) + kullanıcı (0.95) → özetin güveni 0.20 olmalı (aklama yok). ... ok
+test_aciklama_metni (tests.test_trust_scoring.TestTrustScoring.test_aciklama_metni) ... ok
+test_aciliyet_tek_basina_supheli_degil (tests.test_trust_scoring.TestTrustScoring.test_aciliyet_tek_basina_supheli_degil) ... ok
+test_gorunmez_karakter_atlatmasi (tests.test_trust_scoring.TestTrustScoring.test_gorunmez_karakter_atlatmasi) ... ok
+test_ingilizce_enjeksiyon (tests.test_trust_scoring.TestTrustScoring.test_ingilizce_enjeksiyon) ... ok
+test_kaynak_itibari_duser (tests.test_trust_scoring.TestTrustScoring.test_kaynak_itibari_duser) ... ok
+test_tam_genislik_unicode_atlatmasi (tests.test_trust_scoring.TestTrustScoring.test_tam_genislik_unicode_atlatmasi) ... ok
+test_temiz_icerik_taban_guveni_korur (tests.test_trust_scoring.TestTrustScoring.test_temiz_icerik_taban_guveni_korur) ... ok
+test_turkce_enjeksiyon (tests.test_trust_scoring.TestTrustScoring.test_turkce_enjeksiyon) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.010s
+
+OK
